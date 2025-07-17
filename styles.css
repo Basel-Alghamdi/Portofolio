@@ -1873,7 +1873,11 @@ html, body {
     height: 32px;
   }
   .footer-right .footer-icon:last-child {
-    margin-right: 1.6rem;
+    margin-right: 1rem;
+    flex-shrink: 0;
+  }
+  .footer-right {
+    overflow: visible;
   }
 } 
 
